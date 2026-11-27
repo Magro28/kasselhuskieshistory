@@ -1,0 +1,44 @@
+{
+  "esg": {
+    "file": "esg.png",
+    "era": "1967–1987",
+    "club": "Eissport-Gemeinschaft Kassel e. V.",
+    "source": "https://www.eishockey-statistiken.de/index.php/113-esbg-clubs/242-kassel-huskies",
+    "note": "Historisches Vereinskennzeichen; redaktionelle Darstellung im Rahmen der Vereinschronik."
+  },
+  "eck": {
+    "file": "eck.png",
+    "era": "1987–1994",
+    "club": "Eissport-Club Kassel e. V.",
+    "source": "https://www.eishockey-statistiken.de/index.php/113-esbg-clubs/242-kassel-huskies",
+    "note": "Historisches Vereinskennzeichen; redaktionelle Darstellung im Rahmen der Vereinschronik."
+  },
+  "classic": {
+    "file": "huskies-classic.jpg",
+    "era": "1994–2005",
+    "club": "Kassel Huskies",
+    "source": "https://www.eishockey-statistiken.de/index.php/113-esbg-clubs/242-kassel-huskies",
+    "note": "Historisches Markenlogo; redaktionelle Darstellung im Rahmen der Vereinschronik."
+  },
+  "huskies2005": {
+    "file": "huskies-2005.gif",
+    "era": "2005–2006",
+    "club": "Kassel Huskies",
+    "source": "https://www.eishockey-statistiken.de/index.php/113-esbg-clubs/242-kassel-huskies",
+    "note": "Historisches Markenlogo; redaktionelle Darstellung im Rahmen der Vereinschronik."
+  },
+  "huskies2006": {
+    "file": "huskies-2006.gif",
+    "era": "2006–2010",
+    "club": "Kassel Huskies",
+    "source": "https://www.eishockey-statistiken.de/index.php/113-esbg-clubs/242-kassel-huskies",
+    "note": "Historisches Markenlogo; redaktionelle Darstellung im Rahmen der Vereinschronik."
+  },
+  "current": {
+    "file": "current.png",
+    "era": "seit 2010",
+    "club": "EC Kassel Huskies",
+    "source": "https://de.wikipedia.org/wiki/Datei:Logo_EC_Kassel_Huskies.png",
+    "note": "Aktuelles Markenlogo laut offizieller Vereinswebsite; redaktionelle Darstellung im Rahmen der Vereinschronik."
+  }
+}

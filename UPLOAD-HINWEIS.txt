@@ -1,0 +1,10 @@
+GITHUB PAGES
+
+1. Lade den INHALT dieses Ordners in das Stammverzeichnis deines GitHub-Repositories.
+2. Öffne auf GitHub: Settings > Pages.
+3. Wähle unter Build and deployment: Deploy from a branch.
+4. Wähle den Branch main und den Ordner /(root).
+5. Speichern.
+
+Die Seite funktioniert auch unter einer Projektadresse wie:
+https://BENUTZERNAME.github.io/REPOSITORY/

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080f15">
+  <meta name="description" content="KASSEL — UNKAPUTTBAR. Eine interaktive, animierte Chronik der Kassel Huskies. Geschichte, Menschen und die Liebe zum Eishockey.">
+  <title>KASSEL — UNKAPUTTBAR. Die Huskies-Chronik</title>
+  <link rel="icon" href="./public/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./public/fonts/display.css">
+  <link rel="stylesheet" href="./public/fonts/body.css">
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body data-theme="ice">
+  <a class="skip" href="#story-title">Zum Inhalt</a>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="ambient" aria-hidden="true"></div>
+  <header class="topbar" aria-label="Präsentationssteuerung">
+    <button class="brand" id="home" title="Zurück zum Auftakt">
+      <span class="brand-logo-wrap"><img id="brand-logo" src="./public/logos/current.png" alt=""></span>
+      <span><span id="brand-name">EC KASSEL HUSKIES</span><span class="brand-sub" id="brand-era">SEIT 2010</span></span>
+    </button>
+    <nav class="topnav" aria-label="Hauptnavigation">
+      <button id="open-people" class="nav-button">Menschen</button>
+      <button id="open-chapters" class="nav-button chapter-button"><span class="menu-icon">☰</span><span class="nav-label">Kapitel</span></button>
+      <div class="utilities">
+        <button id="sound" class="icon-button" aria-label="Atmosphäre einschalten" title="Atmosphärischer Klang (M)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3Zm13 0 5 6m0-6-5 6"/></svg></button>
+        <button id="settings" class="icon-button" aria-label="Einstellungen" title="Tempo und Darstellung"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 17h16M8 4v6m8 4v6"/></svg></button>
+        <button id="fullscreen" class="icon-button" aria-label="Vollbild einschalten" title="Vollbild (F)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/></svg></button>
+        <button id="open-sources" class="source-button" title="Quellen und Bildnachweise">Quellen</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="presentation" aria-label="Interaktive Geschichte">
+    <div class="giant-year" id="giant-year" aria-hidden="true">KASSEL</div>
+    <div id="world" class="world" role="img" aria-label="Animierte Eishockeygrafik zur Geschichte">
+      <div class="world-fallback" hidden>Die Geschichte bleibt.<br><small>Texte, Fotos und Navigation sind vollständig verfügbar.</small></div>
+    </div>
+    <div class="world-coordinates" aria-hidden="true"><span>51°18′ N</span><i></i><span>09°29′ O</span></div>
+    <div class="scene-art-label" id="art-label" aria-hidden="true">ARCHIV / 001</div>
+    <button class="art-interaction" id="art-interaction" title="Grafikbewegung zurücksetzen"><span>◎</span> <span id="art-instruction">BEWEGEN, UM ZU ENTDECKEN</span></button>
+
+    <section class="story" id="story" aria-labelledby="story-title">
+      <div class="chapter-eyebrow"><span class="chapter-index" id="chapter-index">00 / PROLOG</span><span class="eyebrow-line"></span><span id="scene-year">1960er — 2026</span></div>
+      <p class="kicker" id="scene-kicker">DIE INTERAKTIVE CHRONIK</p>
+      <h1 id="story-title" tabindex="-1"><span id="title-main">EINE STADT.</span><span id="title-accent">UNKAPUTTBAR.</span></h1>
+      <p class="story-description" id="scene-description"></p>
+      <div class="scene-facts" id="scene-facts"></div>
+      <div class="story-actions">
+        <button class="primary-button" id="start"><span>Weiter</span><span class="arrow">→</span></button>
+        <button class="text-button" id="detail"><span class="plus">+</span> Vertiefen</button>
+      </div>
+    </section>
+
+    <aside class="side-rail" aria-label="Aktuelles Kapitel"><span id="rail-label">PROLOG</span><div id="rail-dots"></div><span id="rail-number">01 — 30</span></aside>
+    <div class="photo-caption" id="photo-caption"></div>
+    <div class="click-cue" aria-hidden="true"><span class="click-pulse"></span><span>Klicken, um weiterzugehen</span></div>
+    <div class="chapter-transition" aria-hidden="true"><span id="transition-label"></span></div>
+    <p id="scene-announcement" class="sr-only" aria-live="polite"></p>
+  </main>
+
+  <footer class="transport" aria-label="Wiedergabesteuerung">
+    <div class="timeline" id="timeline" aria-label="Zeitleiste der Kapitel"></div>
+    <div class="transport-row">
+      <div class="now"><span class="now-index" id="now-index">01<span>/ 30</span></span><span class="now-divider"></span><div><span class="mini-label">KAPITEL</span><span id="now-title">Eine Stadt. Ein Rudel.</span></div></div>
+      <div class="playback">
+        <button id="previous" class="icon-button" aria-label="Vorherige Szene" title="Vorherige Szene (←)">←</button>
+        <button id="play" class="play-button" aria-label="Autoplay starten" title="Autoplay starten oder pausieren (Leertaste)"><span id="play-symbol">▶</span><span id="play-label">AUTO</span><span class="play-progress"><i id="play-progress"></i></span></button>
+        <button id="next" class="icon-button next-button" aria-label="Nächste Szene" title="Nächste Szene (→)">→</button>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="overlay" aria-labelledby="overlay-title">
+    <div class="dialog-top"><span class="dialog-eyebrow" id="overlay-eyebrow">DAS ARCHIV</span><button id="close-overlay" class="icon-button" aria-label="Schließen">✕</button></div>
+    <div id="overlay-content"></div>
+  </dialog>
+  <div id="toast" class="toast" role="status"></div>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
